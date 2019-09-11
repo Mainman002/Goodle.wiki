@@ -13,9 +13,9 @@ Current features include:
 1. various keyboard shortcuts to speed things up
 
 as far as Keyboard shortcuts go this is what I have currently:
-Left Mouse: paint
-Right Mouse: Erase
-Middle Mouse: Color Select
+1. Left Mouse: paint
+1. Right Mouse: Erase
+1. Middle Mouse: Color Select
 1. (1): Pencil
 1. (2): Eraser
 1. (3): Color Picker
